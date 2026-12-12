@@ -35,7 +35,7 @@ public class LineMapping {
     @Override
     public String toString() {
         String oldPart = (oldLine == 0) ? "-" : String.valueOf(oldLine);
-        String newPart = "-1"; // the project spec uses -1 for "no new line"
+        String newPart = "-1";
         if (!newLines.isEmpty()) {
             List<String> numbers = new ArrayList<>();
             for (int n : newLines) {
