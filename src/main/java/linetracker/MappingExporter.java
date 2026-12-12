@@ -11,7 +11,7 @@ import java.util.List;
  *   1 -> 1 UNCHANGED
  *   3 -> 5,6 SPLIT
  *   4 -> 8 MOVED
- *   7 -> - DELETED
+ *   7 -> -1 DELETED
  *   - -> 9 ADDED
  */
 public class MappingExporter {

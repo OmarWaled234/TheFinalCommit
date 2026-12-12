@@ -31,11 +31,11 @@ public class LineMapping {
         this(oldLine, List.of(newLine), type);
     }
 
-    /** Prints like "3 -> 5,6 SPLIT", "7 -> - DELETED" or "- -> 9 ADDED". */
+    /** Prints like "3 -> 5,6 SPLIT", "7 -> -1 DELETED" or "- -> 9 ADDED". */
     @Override
     public String toString() {
         String oldPart = (oldLine == 0) ? "-" : String.valueOf(oldLine);
-        String newPart = "-";
+        String newPart = "-1"; // the project spec uses -1 for "no new line"
         if (!newLines.isEmpty()) {
             List<String> numbers = new ArrayList<>();
             for (int n : newLines) {

@@ -40,7 +40,7 @@ new LineMapping(0, 9, MappingType.ADDED)                 // new 9 is new (0 = no
 1 -> 1 UNCHANGED
 3 -> 5,6 SPLIT
 4 -> 8 MOVED
-7 -> - DELETED
+7 -> -1 DELETED
 - -> 9 ADDED
 ```
 
