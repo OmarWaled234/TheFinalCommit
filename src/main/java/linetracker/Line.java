@@ -1,12 +1,5 @@
 package linetracker;
 
-/**
- * One line of a source file.
- *
- * number     - the line number, starting at 1 (like in an editor)
- * text       - the line exactly as it is in the file
- * normalized - a cleaned-up copy used for matching (see FileLoader.normalize)
- */
 public class Line {
     public final int number;
     public final String text;

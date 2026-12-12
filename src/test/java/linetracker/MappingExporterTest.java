@@ -24,7 +24,7 @@ class MappingExporterTest {
             "1 -> 1 UNCHANGED\n"
             + "3 -> 5,6 SPLIT\n"
             + "4 -> 8 MOVED\n"
-            + "7 -> - DELETED\n"
+            + "7 -> -1 DELETED\n"
             + "- -> 9 ADDED\n";
 
     @Test
