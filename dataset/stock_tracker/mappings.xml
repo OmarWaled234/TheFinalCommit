@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- type uses the MappingType names from docs/data-model.md.
+     new="-1" means the line has no match in the new file. Blank lines are left out on purpose: several blank
+     lines could fit equally well, so there is no single correct answer for them.
+     Lines that are only a closing brace are left out for the same reason. -->
+<filePair id="stock_tracker">
+  <oldFile>StockTracker_old.java</oldFile>
+  <newFile>StockTracker_new.java</newFile>
+  <changes>addItem() parameters renamed, loop variable renamed, describeItem() return line split over 3 lines, isEmpty() moved to the end, removeItem() deleted, LOW_STOCK_LIMIT added</changes>
+  <mappings>
+    <mapping old="1" new="1" type="UNCHANGED"/>
+    <mapping old="2" new="2" type="UNCHANGED"/>
+    <mapping old="4" new="4" type="UNCHANGED"/>
+    <mapping old="5" new="6" type="UNCHANGED"/>
+    <mapping old="6" new="7" type="UNCHANGED"/>
+    <mapping old="8" new="9" type="MODIFIED"/>
+    <mapping old="9" new="10" type="MODIFIED"/>
+    <mapping old="10" new="11" type="MODIFIED"/>
+    <mapping old="13" new="28" type="MOVED"/>
+    <mapping old="14" new="29" type="MOVED"/>
+    <mapping old="17" new="14" type="UNCHANGED"/>
+    <mapping old="18" new="15" type="UNCHANGED"/>
+    <mapping old="19" new="16" type="MODIFIED"/>
+    <mapping old="20" new="17" type="MODIFIED"/>
+    <mapping old="22" new="19" type="UNCHANGED"/>
+    <mapping old="25" new="22" type="UNCHANGED"/>
+    <mapping old="26" new="23,24,25" type="SPLIT"/>
+    <mapping old="29" new="-1" type="DELETED"/>
+    <mapping old="30" new="-1" type="DELETED"/>
+    <mapping old="31" new="-1" type="DELETED"/>
+  </mappings>
+</filePair>
