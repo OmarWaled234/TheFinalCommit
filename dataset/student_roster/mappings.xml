@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<filePair id="student_roster">
+  <oldFile>StudentRoster_old.java</oldFile>
+  <newFile>StudentRoster_new.java</newFile>
+  <changes>Collections import added, isFull() moved up, enroll() condition changed, drop() deleted, printRoster() sorts and prints a count</changes>
+  <mappings>
+    <mapping old="1" new="1" type="UNCHANGED"/>
+    <mapping old="2" new="3" type="UNCHANGED"/>
+    <mapping old="4" new="5" type="UNCHANGED"/>
+    <mapping old="5" new="6" type="UNCHANGED"/>
+    <mapping old="6" new="7" type="UNCHANGED"/>
+    <mapping old="8" new="9" type="UNCHANGED"/>
+    <mapping old="9" new="10" type="UNCHANGED"/>
+    <mapping old="12" new="17" type="UNCHANGED"/>
+    <mapping old="13" new="18" type="MODIFIED"/>
+    <mapping old="14" new="19" type="UNCHANGED"/>
+    <mapping old="16" new="21" type="UNCHANGED"/>
+    <mapping old="17" new="22" type="UNCHANGED"/>
+    <mapping old="20" new="-1" type="DELETED"/>
+    <mapping old="21" new="-1" type="DELETED"/>
+    <mapping old="24" new="25" type="UNCHANGED"/>
+    <mapping old="25" new="26" type="UNCHANGED"/>
+    <mapping old="28" new="13" type="MOVED"/>
+    <mapping old="29" new="14" type="MOVED"/>
+    <mapping old="32" new="29" type="UNCHANGED"/>
+    <mapping old="33" new="32" type="MODIFIED"/>
+    <mapping old="34" new="33" type="MODIFIED"/>
+    <mapping old="35" new="34" type="MODIFIED"/>
+  </mappings>
+</filePair>

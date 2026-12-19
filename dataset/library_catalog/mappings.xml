@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<filePair id="library_catalog">
+  <oldFile>LibraryCatalog_old.java</oldFile>
+  <newFile>LibraryCatalog_new.java</newFile>
+  <changes>2 imports added, size() and titleOf() moved up, giveBack() renamed to returnBook(), printAll() deleted, availableTitles() added</changes>
+  <mappings>
+    <mapping old="1" new="2" type="UNCHANGED"/>
+    <mapping old="2" new="4" type="UNCHANGED"/>
+    <mapping old="4" new="6" type="UNCHANGED"/>
+    <mapping old="5" new="7" type="UNCHANGED"/>
+    <mapping old="6" new="8" type="UNCHANGED"/>
+    <mapping old="8" new="18" type="UNCHANGED"/>
+    <mapping old="9" new="19" type="UNCHANGED"/>
+    <mapping old="10" new="20" type="UNCHANGED"/>
+    <mapping old="13" new="23" type="UNCHANGED"/>
+    <mapping old="14" new="24" type="UNCHANGED"/>
+    <mapping old="15" new="25" type="UNCHANGED"/>
+    <mapping old="17" new="27" type="UNCHANGED"/>
+    <mapping old="18" new="28" type="UNCHANGED"/>
+    <mapping old="21" new="31" type="MODIFIED"/>
+    <mapping old="22" new="32" type="UNCHANGED"/>
+    <mapping old="25" new="10" type="MOVED"/>
+    <mapping old="26" new="11" type="MOVED"/>
+    <mapping old="29" new="14" type="MOVED"/>
+    <mapping old="30" new="15" type="MOVED"/>
+    <mapping old="33" new="-1" type="DELETED"/>
+    <mapping old="34" new="-1" type="DELETED"/>
+    <mapping old="35" new="-1" type="DELETED"/>
+  </mappings>
+</filePair>

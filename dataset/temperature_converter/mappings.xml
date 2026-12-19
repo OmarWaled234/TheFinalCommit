@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<filePair id="temperature_converter">
+  <oldFile>TemperatureConverter_old.java</oldFile>
+  <newFile>TemperatureConverter_new.java</newFile>
+  <changes>RATIO value changed, KELVIN_OFFSET added, describe() limit and label changed, isSafeRange() split from 1 line into 5, Kelvin print added to main()</changes>
+  <mappings>
+    <mapping old="1" new="1" type="UNCHANGED"/>
+    <mapping old="2" new="2" type="UNCHANGED"/>
+    <mapping old="3" new="3" type="MODIFIED"/>
+    <mapping old="5" new="6" type="UNCHANGED"/>
+    <mapping old="6" new="7" type="UNCHANGED"/>
+    <mapping old="9" new="10" type="UNCHANGED"/>
+    <mapping old="10" new="11" type="UNCHANGED"/>
+    <mapping old="13" new="14" type="UNCHANGED"/>
+    <mapping old="14" new="15" type="MODIFIED"/>
+    <mapping old="17" new="18" type="UNCHANGED"/>
+    <mapping old="18" new="19" type="UNCHANGED"/>
+    <mapping old="19" new="20" type="UNCHANGED"/>
+    <mapping old="20" new="21" type="UNCHANGED"/>
+    <mapping old="21" new="22" type="UNCHANGED"/>
+    <mapping old="22" new="23" type="MODIFIED"/>
+    <mapping old="23" new="24" type="MODIFIED"/>
+    <mapping old="24" new="25" type="UNCHANGED"/>
+    <mapping old="25" new="26" type="UNCHANGED"/>
+    <mapping old="29" new="30,31,32,33,34" type="SPLIT"/>
+    <mapping old="31" new="36" type="UNCHANGED"/>
+    <mapping old="32" new="37" type="UNCHANGED"/>
+    <mapping old="33" new="38" type="UNCHANGED"/>
+    <mapping old="34" new="40" type="UNCHANGED"/>
+  </mappings>
+</filePair>

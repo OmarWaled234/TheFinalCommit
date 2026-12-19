@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<filePair id="bank_account">
+  <oldFile>BankAccount_old.java</oldFile>
+  <newFile>BankAccount_new.java</newFile>
+  <changes>amt renamed to amount, check added to deposit(), resetCount() deleted, summary() return line split over 3 lines</changes>
+  <mappings>
+    <mapping old="1" new="1" type="UNCHANGED"/>
+    <mapping old="2" new="2" type="UNCHANGED"/>
+    <mapping old="3" new="3" type="UNCHANGED"/>
+    <mapping old="4" new="4" type="UNCHANGED"/>
+    <mapping old="6" new="6" type="UNCHANGED"/>
+    <mapping old="7" new="7" type="UNCHANGED"/>
+    <mapping old="8" new="8" type="UNCHANGED"/>
+    <mapping old="9" new="9" type="UNCHANGED"/>
+    <mapping old="12" new="12" type="MODIFIED"/>
+    <mapping old="13" new="16" type="MODIFIED"/>
+    <mapping old="14" new="17" type="UNCHANGED"/>
+    <mapping old="17" new="20" type="MODIFIED"/>
+    <mapping old="18" new="21" type="MODIFIED"/>
+    <mapping old="19" new="22" type="UNCHANGED"/>
+    <mapping old="21" new="24" type="MODIFIED"/>
+    <mapping old="22" new="25" type="UNCHANGED"/>
+    <mapping old="23" new="26" type="UNCHANGED"/>
+    <mapping old="26" new="-1" type="DELETED"/>
+    <mapping old="27" new="-1" type="DELETED"/>
+    <mapping old="30" new="29" type="UNCHANGED"/>
+    <mapping old="31" new="30,31,32" type="SPLIT"/>
+    <mapping old="34" new="35" type="UNCHANGED"/>
+    <mapping old="35" new="36" type="UNCHANGED"/>
+  </mappings>
+</filePair>
