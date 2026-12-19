@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- type uses the MappingType names from docs/data-model.md.
+     new="-1" means the line has no match in the new file. Blank lines are left out on purpose: several blank
+     lines could fit equally well, so there is no single correct answer for them. -->
+<filePair id="inventory_manager">
+  <oldFile>InventoryManager_old.java</oldFile>
+  <newFile>InventoryManager_new.java</newFile>
+  <changes>2 imports added, countOf() and setLowStockLimit() moved up, debug print deleted, lowItems() added</changes>
+  <mappings>
+    <mapping old="1" new="1" type="UNCHANGED"/>
+    <mapping old="3" new="4" type="UNCHANGED"/>
+    <mapping old="4" new="6" type="UNCHANGED"/>
+    <mapping old="6" new="8" type="UNCHANGED"/>
+    <mapping old="8" new="10" type="UNCHANGED"/>
+    <mapping old="9" new="11" type="UNCHANGED"/>
+    <mapping old="11" new="21" type="UNCHANGED"/>
+    <mapping old="12" new="22" type="UNCHANGED"/>
+    <mapping old="13" new="23" type="UNCHANGED"/>
+    <mapping old="14" new="24" type="UNCHANGED"/>
+    <mapping old="15" new="25" type="UNCHANGED"/>
+    <mapping old="16" new="-1" type="DELETED"/>
+    <mapping old="17" new="26" type="UNCHANGED"/>
+    <mapping old="19" new="28" type="UNCHANGED"/>
+    <mapping old="20" new="29" type="UNCHANGED"/>
+    <mapping old="21" new="30" type="UNCHANGED"/>
+    <mapping old="22" new="31" type="UNCHANGED"/>
+    <mapping old="23" new="32" type="UNCHANGED"/>
+    <mapping old="24" new="33" type="UNCHANGED"/>
+    <mapping old="25" new="34" type="UNCHANGED"/>
+    <mapping old="26" new="35" type="UNCHANGED"/>
+    <mapping old="28" new="17" type="MOVED"/>
+    <mapping old="29" new="18" type="MOVED"/>
+    <mapping old="30" new="19" type="MOVED"/>
+    <mapping old="32" new="37" type="UNCHANGED"/>
+    <mapping old="33" new="38" type="UNCHANGED"/>
+    <mapping old="34" new="39" type="UNCHANGED"/>
+    <mapping old="36" new="13" type="MOVED"/>
+    <mapping old="37" new="14" type="MOVED"/>
+    <mapping old="38" new="15" type="MOVED"/>
+    <mapping old="39" new="50" type="UNCHANGED"/>
+  </mappings>
+</filePair>
