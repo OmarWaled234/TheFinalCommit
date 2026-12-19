@@ -71,4 +71,26 @@ class ModifiedSplitMatcherTest {
         existing.add(new LineMapping(1, 1, MappingType.UNCHANGED));
         assertTrue(new ModifiedSplitMatcher().match(o, n, existing).isEmpty());
     }
+
+    // Two old lines are equally similar to the new "compute(z)" line. Only the surroundings tell them
+    // apart: the new line sits between start(); and finish();, exactly like old line 2.
+    // New lines were inserted at the top, so by position alone old line 4 would look closer.
+    @Test
+    void contextDecidesBetweenEquallySimilarCandidates() {
+        List<Line> o = lines("start();", "value = compute(x);", "finish();", "value = compute(y);", "end();");
+        List<Line> n = lines("log(\"begin\");", "log(\"setup\");", "start();", "value = compute(z);", "finish();");
+        List<LineMapping> exact = new ArrayList<>();
+        exact.add(new LineMapping(1, 3, MappingType.UNCHANGED));
+        exact.add(new LineMapping(3, 5, MappingType.UNCHANGED));
+
+        List<LineMapping> withoutContext = new ModifiedSplitMatcher(0.60, 0.75, 5, 0.0).match(o, n, exact);
+        assertEquals(1, withoutContext.size());
+        assertEquals(4, withoutContext.get(0).oldLine);      // closest position wins the tie
+
+        List<LineMapping> withContext = new ModifiedSplitMatcher().match(o, n, exact);
+        assertEquals(1, withContext.size());
+        assertEquals(2, withContext.get(0).oldLine);         // matching neighbours win
+        assertEquals(List.of(4), withContext.get(0).newLines);
+        assertEquals(MappingType.MODIFIED, withContext.get(0).type);
+    }
 }
