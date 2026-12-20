@@ -16,10 +16,9 @@ Everything is in the package `linetracker`. Line numbers always start at 1.
 List<Line> oldLines = FileLoader.load("Foo_v1.java");
 List<Line> newLines = FileLoader.load("Foo_v2.java");
 
-List<LineMapping> mappings = new ArrayList<>();
-// Person 2 adds UNCHANGED and MOVED mappings
-// Person 3 adds MODIFIED and SPLIT mappings
-// any old line left over is DELETED, any new line left over is ADDED
+// ExactMatcher (UNCHANGED, MOVED), then ModifiedSplitMatcher (MODIFIED, SPLIT),
+// then any old line left over is DELETED and any new line left over is ADDED
+List<LineMapping> mappings = new LineTracker().track(oldLines, newLines);
 
 MappingExporter.print(mappings);
 MappingExporter.save(mappings, "Foo_result.txt");
