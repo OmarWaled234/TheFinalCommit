@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<filePair id="grade_book">
+  <oldFile>GradeBook_old.java</oldFile>
+  <newFile>GradeBook_new.java</newFile>
+  <changes>getCourseName() moved up, debug print in addGrade() deleted, empty check added to average(), highest() moved to the end and its start value changed</changes>
+  <mappings>
+    <mapping old="1" new="1" type="UNCHANGED"/>
+    <mapping old="2" new="2" type="UNCHANGED"/>
+    <mapping old="4" new="4" type="UNCHANGED"/>
+    <mapping old="5" new="5" type="UNCHANGED"/>
+    <mapping old="6" new="6" type="UNCHANGED"/>
+    <mapping old="8" new="8" type="UNCHANGED"/>
+    <mapping old="9" new="9" type="UNCHANGED"/>
+    <mapping old="12" new="16" type="UNCHANGED"/>
+    <mapping old="13" new="-1" type="DELETED"/>
+    <mapping old="14" new="17" type="UNCHANGED"/>
+    <mapping old="17" new="31" type="MOVED"/>
+    <mapping old="18" new="32" type="MODIFIED"/>
+    <mapping old="19" new="33" type="MOVED"/>
+    <mapping old="20" new="34" type="MOVED"/>
+    <mapping old="21" new="35" type="MOVED"/>
+    <mapping old="24" new="38" type="MOVED"/>
+    <mapping old="27" new="20" type="UNCHANGED"/>
+    <mapping old="28" new="24" type="UNCHANGED"/>
+    <mapping old="29" new="25" type="UNCHANGED"/>
+    <mapping old="30" new="26" type="UNCHANGED"/>
+    <mapping old="32" new="28" type="UNCHANGED"/>
+    <mapping old="35" new="12" type="MOVED"/>
+    <mapping old="36" new="13" type="MOVED"/>
+  </mappings>
+</filePair>
